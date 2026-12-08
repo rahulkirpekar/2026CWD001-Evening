@@ -1,0 +1,19 @@
+interface - 100% abstraction
+---------
+
+public interface A
+{
+	// 1. Data Members(public static final)---constant variables
+
+
+	// 2. Member function
+		1. abstract method(public abstract)
+		2. Non-abstract method(static(8),default(8),private(9))
+}
+
+	
+
+	class		interface	interface		class
+	  |--extends	   |--extends	  |--implements		  |--X(Not possible in Java)
+	class		interface	class			interface
+
